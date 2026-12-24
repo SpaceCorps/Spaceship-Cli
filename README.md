@@ -1,16 +1,22 @@
-# Spaceship CLI
+# Spaceship CLI: domains and DNS records from your terminal
+
+[![Spaceship CLI: domains and DNS records from your terminal](docs/og-image.png)](https://spacecorps.github.io/Spaceship-Cli/)
 
 [![CI](https://github.com/SpaceCorps/Spaceship-Cli/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/Spaceship-Cli/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/Spaceship-Cli?style=flat-square)](https://github.com/SpaceCorps/Spaceship-Cli/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-informational?style=flat-square)](https://spacecorps.github.io/Spaceship-Cli/)
 
-A blazing fast, native Rust CLI for the [Spaceship API](https://docs.spaceship.dev/), optimized for developers and autonomous AI agents. Originally created as a .NET prototype by Niels Bosma, now fully ported to native Rust Edition 2024 by SpaceCorps.
+**Spaceship CLI** is a command-line client for the [Spaceship](https://docs.spaceship.dev/) domain registrar API. Check and register domains, manage DNS records and contacts, and work with SellerHub and Hyperlift from a shell, a script or an AI agent. It is one native Rust binary with YAML or JSON output.
+
+Originally a .NET prototype by Niels Bosma, ported to Rust by [SpaceCorps](https://github.com/SpaceCorps).
+
+[Install](#installation) · [Authentication](#authentication) · [Commands](#commands-overview) · [Documentation](https://spacecorps.github.io/Spaceship-Cli/) · [AI agent guide](https://spacecorps.github.io/Spaceship-Cli/llms.txt)
 
 ## Installation
 
 ### Precompiled Binaries
-Download the latest static binary for your architecture from [Releases](https://github.com/SpaceCorps/Spaceship-Cli/releases):
+Download the latest binary for your architecture from [Releases](https://github.com/SpaceCorps/Spaceship-Cli/releases):
 - **macOS** (Apple Silicon `aarch64` & Intel `x86_64`)
 - **Linux** (musl static `x86_64` & `aarch64`)
 - **Windows** (`x86_64` msvc)
@@ -179,6 +185,17 @@ Exit codes:
 - `5`: `rate_limited`
 - `6`: `invalid_input`
 - `7`: `no_account` (run `spaceship accounts list` or pass credentials)
+
+## More SpaceCorps tools
+
+| Tool | What it does |
+|:---|:---|
+| [Cloudflare CLI](https://github.com/SpaceCorps/Cloudflare-Cli) | DNS, zones, page rules and cache purge on the Cloudflare v4 API. |
+| [Loopia CLI](https://github.com/SpaceCorps/Loopia-Cli) | Domains, subdomains, DNS records and billing over Loopia's XML-RPC API. |
+| [Namecheap CLI](https://github.com/SpaceCorps/namecheap-cli) | Domain availability, DNS management and account administration. |
+| [Sliplane CLI](https://github.com/SpaceCorps/Sliplane-Cli) | Deploy and manage services on Sliplane cloud hosting. |
+
+See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [SpaceCorps](https://spacecorps.tech), the team behind the [Space3d](https://github.com/SpaceCorps/Space3d) game engine and the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/).
 
 ## License
 
