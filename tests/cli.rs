@@ -151,7 +151,7 @@ impl Drop for Env {
 }
 
 fn probe_route() -> Route {
-    ("GET", "domains?take=1", 200, json!({"items": [], "total": 0}))
+    ("GET", "domains?take=1&skip=0", 200, json!({"items": [], "total": 0}))
 }
 
 #[test]
