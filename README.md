@@ -199,4 +199,4 @@ See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [Spac
 
 ## License
 
-[MIT License](LICENSE) — Copyright (c) 2026 Niels Bosma, SpaceCorps contributors.
+[MIT License](LICENSE) — Copyright (c) 2027 Niels Bosma, SpaceCorps contributors.
